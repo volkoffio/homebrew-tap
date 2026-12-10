@@ -1,13 +1,13 @@
 # Source-of-truth Homebrew cask for volkterm. scripts/release.sh copies it into
-# baffolobill/homebrew-tap (Casks/volkterm.rb) on every publish and sets version + sha256.
+# volkoffio/homebrew-tap (Casks/volkterm.rb) on every publish and sets version + sha256.
 cask "volkterm" do
   version "1.5.31"
   sha256 "9179abc6027f0bcba66eaba5a1701ce3c352cda633343890d3e2b660bc2f5452"
 
-  url "https://github.com/baffolobill/volkterm/releases/download/v#{version}/volkterm-#{version}.dmg"
+  url "https://github.com/volkoffio/volkterm/releases/download/v#{version}/volkterm-#{version}.dmg"
   name "volkterm"
   desc "Tiled terminal on libghostty for running many coding agents at once"
-  homepage "https://github.com/baffolobill/volkterm"
+  homepage "https://github.com/volkoffio/volkterm"
 
   depends_on macos: :sonoma
 
