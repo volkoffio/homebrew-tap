@@ -1,8 +1,8 @@
 # Source-of-truth Homebrew cask for volkterm. scripts/release.sh copies it into
 # volkoffio/homebrew-tap (Casks/volkterm.rb) on every publish and sets version + sha256.
 cask "volkterm" do
-  version "1.5.31"
-  sha256 "9179abc6027f0bcba66eaba5a1701ce3c352cda633343890d3e2b660bc2f5452"
+  version "1.5.32"
+  sha256 "dbf0919cf4d2be07bdf744deae2e5d80990cf4568b2aa6506dc9ae3742665a85"
 
   url "https://github.com/volkoffio/volkterm/releases/download/v#{version}/volkterm-#{version}.dmg"
   name "volkterm"
